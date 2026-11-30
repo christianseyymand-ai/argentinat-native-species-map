@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-11-23T22:18:01Z",
+  "updated_at_utc": "2026-11-30T23:35:04Z",
   "tile_degrees": 1.0,
-  "total_observations": 258392,
+  "total_observations": 260872,
   "tiles_count": 334,
   "tiles": {
     "-22,-67": {
@@ -32,7 +32,7 @@
       "path": "geojson_tiles/tile_lat_m23_lon_m64.geojson",
       "lat": -23,
       "lon": -64,
-      "count": 295,
+      "count": 297,
       "bounds": {
         "south": -23,
         "west": -64,
@@ -44,7 +44,7 @@
       "path": "geojson_tiles/tile_lat_m23_lon_m65.geojson",
       "lat": -23,
       "lon": -65,
-      "count": 401,
+      "count": 403,
       "bounds": {
         "south": -23,
         "west": -65,
@@ -56,7 +56,7 @@
       "path": "geojson_tiles/tile_lat_m23_lon_m66.geojson",
       "lat": -23,
       "lon": -66,
-      "count": 530,
+      "count": 539,
       "bounds": {
         "south": -23,
         "west": -66,
@@ -128,7 +128,7 @@
       "path": "geojson_tiles/tile_lat_m24_lon_m65.geojson",
       "lat": -24,
       "lon": -65,
-      "count": 1685,
+      "count": 1714,
       "bounds": {
         "south": -24,
         "west": -65,
@@ -140,7 +140,7 @@
       "path": "geojson_tiles/tile_lat_m24_lon_m66.geojson",
       "lat": -24,
       "lon": -66,
-      "count": 1467,
+      "count": 1486,
       "bounds": {
         "south": -24,
         "west": -66,
@@ -152,7 +152,7 @@
       "path": "geojson_tiles/tile_lat_m24_lon_m67.geojson",
       "lat": -24,
       "lon": -67,
-      "count": 43,
+      "count": 44,
       "bounds": {
         "south": -24,
         "west": -67,
@@ -212,7 +212,7 @@
       "path": "geojson_tiles/tile_lat_m25_lon_m62.geojson",
       "lat": -25,
       "lon": -62,
-      "count": 530,
+      "count": 531,
       "bounds": {
         "south": -25,
         "west": -62,
@@ -248,7 +248,7 @@
       "path": "geojson_tiles/tile_lat_m25_lon_m65.geojson",
       "lat": -25,
       "lon": -65,
-      "count": 574,
+      "count": 576,
       "bounds": {
         "south": -25,
         "west": -65,
@@ -260,7 +260,7 @@
       "path": "geojson_tiles/tile_lat_m25_lon_m66.geojson",
       "lat": -25,
       "lon": -66,
-      "count": 3295,
+      "count": 3349,
       "bounds": {
         "south": -25,
         "west": -66,
@@ -272,7 +272,7 @@
       "path": "geojson_tiles/tile_lat_m25_lon_m67.geojson",
       "lat": -25,
       "lon": -67,
-      "count": 76,
+      "count": 78,
       "bounds": {
         "south": -25,
         "west": -67,
@@ -296,7 +296,7 @@
       "path": "geojson_tiles/tile_lat_m26_lon_m54.geojson",
       "lat": -26,
       "lon": -54,
-      "count": 640,
+      "count": 641,
       "bounds": {
         "south": -26,
         "west": -54,
@@ -308,7 +308,7 @@
       "path": "geojson_tiles/tile_lat_m26_lon_m55.geojson",
       "lat": -26,
       "lon": -55,
-      "count": 3521,
+      "count": 3534,
       "bounds": {
         "south": -26,
         "west": -55,
@@ -332,7 +332,7 @@
       "path": "geojson_tiles/tile_lat_m26_lon_m59.geojson",
       "lat": -26,
       "lon": -59,
-      "count": 784,
+      "count": 785,
       "bounds": {
         "south": -26,
         "west": -59,
@@ -368,7 +368,7 @@
       "path": "geojson_tiles/tile_lat_m26_lon_m62.geojson",
       "lat": -26,
       "lon": -62,
-      "count": 797,
+      "count": 798,
       "bounds": {
         "south": -26,
         "west": -62,
@@ -416,7 +416,7 @@
       "path": "geojson_tiles/tile_lat_m26_lon_m66.geojson",
       "lat": -26,
       "lon": -66,
-      "count": 1122,
+      "count": 1135,
       "bounds": {
         "south": -26,
         "west": -66,
@@ -428,7 +428,7 @@
       "path": "geojson_tiles/tile_lat_m26_lon_m67.geojson",
       "lat": -26,
       "lon": -67,
-      "count": 291,
+      "count": 296,
       "bounds": {
         "south": -26,
         "west": -67,
@@ -452,7 +452,7 @@
       "path": "geojson_tiles/tile_lat_m27_lon_m54.geojson",
       "lat": -27,
       "lon": -54,
-      "count": 355,
+      "count": 357,
       "bounds": {
         "south": -27,
         "west": -54,
@@ -464,7 +464,7 @@
       "path": "geojson_tiles/tile_lat_m27_lon_m55.geojson",
       "lat": -27,
       "lon": -55,
-      "count": 743,
+      "count": 746,
       "bounds": {
         "south": -27,
         "west": -55,
@@ -476,7 +476,7 @@
       "path": "geojson_tiles/tile_lat_m27_lon_m56.geojson",
       "lat": -27,
       "lon": -56,
-      "count": 92,
+      "count": 93,
       "bounds": {
         "south": -27,
         "west": -56,
@@ -500,7 +500,7 @@
       "path": "geojson_tiles/tile_lat_m27_lon_m59.geojson",
       "lat": -27,
       "lon": -59,
-      "count": 1305,
+      "count": 1308,
       "bounds": {
         "south": -27,
         "west": -59,
@@ -512,7 +512,7 @@
       "path": "geojson_tiles/tile_lat_m27_lon_m60.geojson",
       "lat": -27,
       "lon": -60,
-      "count": 875,
+      "count": 878,
       "bounds": {
         "south": -27,
         "west": -60,
@@ -572,7 +572,7 @@
       "path": "geojson_tiles/tile_lat_m27_lon_m65.geojson",
       "lat": -27,
       "lon": -65,
-      "count": 124,
+      "count": 125,
       "bounds": {
         "south": -27,
         "west": -65,
@@ -584,7 +584,7 @@
       "path": "geojson_tiles/tile_lat_m27_lon_m66.geojson",
       "lat": -27,
       "lon": -66,
-      "count": 3573,
+      "count": 3579,
       "bounds": {
         "south": -27,
         "west": -66,
@@ -596,7 +596,7 @@
       "path": "geojson_tiles/tile_lat_m27_lon_m67.geojson",
       "lat": -27,
       "lon": -67,
-      "count": 406,
+      "count": 410,
       "bounds": {
         "south": -27,
         "west": -67,
@@ -608,7 +608,7 @@
       "path": "geojson_tiles/tile_lat_m27_lon_m68.geojson",
       "lat": -27,
       "lon": -68,
-      "count": 19,
+      "count": 21,
       "bounds": {
         "south": -27,
         "west": -68,
@@ -632,7 +632,7 @@
       "path": "geojson_tiles/tile_lat_m28_lon_m55.geojson",
       "lat": -28,
       "lon": -55,
-      "count": 567,
+      "count": 571,
       "bounds": {
         "south": -28,
         "west": -55,
@@ -644,7 +644,7 @@
       "path": "geojson_tiles/tile_lat_m28_lon_m56.geojson",
       "lat": -28,
       "lon": -56,
-      "count": 2890,
+      "count": 2942,
       "bounds": {
         "south": -28,
         "west": -56,
@@ -668,7 +668,7 @@
       "path": "geojson_tiles/tile_lat_m28_lon_m58.geojson",
       "lat": -28,
       "lon": -58,
-      "count": 612,
+      "count": 613,
       "bounds": {
         "south": -28,
         "west": -58,
@@ -680,7 +680,7 @@
       "path": "geojson_tiles/tile_lat_m28_lon_m59.geojson",
       "lat": -28,
       "lon": -59,
-      "count": 4041,
+      "count": 4049,
       "bounds": {
         "south": -28,
         "west": -59,
@@ -692,7 +692,7 @@
       "path": "geojson_tiles/tile_lat_m28_lon_m60.geojson",
       "lat": -28,
       "lon": -60,
-      "count": 642,
+      "count": 643,
       "bounds": {
         "south": -28,
         "west": -60,
@@ -752,7 +752,7 @@
       "path": "geojson_tiles/tile_lat_m28_lon_m65.geojson",
       "lat": -28,
       "lon": -65,
-      "count": 836,
+      "count": 840,
       "bounds": {
         "south": -28,
         "west": -65,
@@ -764,7 +764,7 @@
       "path": "geojson_tiles/tile_lat_m28_lon_m66.geojson",
       "lat": -28,
       "lon": -66,
-      "count": 841,
+      "count": 842,
       "bounds": {
         "south": -28,
         "west": -66,
@@ -776,7 +776,7 @@
       "path": "geojson_tiles/tile_lat_m28_lon_m67.geojson",
       "lat": -28,
       "lon": -67,
-      "count": 365,
+      "count": 368,
       "bounds": {
         "south": -28,
         "west": -67,
@@ -812,7 +812,7 @@
       "path": "geojson_tiles/tile_lat_m29_lon_m56.geojson",
       "lat": -29,
       "lon": -56,
-      "count": 119,
+      "count": 120,
       "bounds": {
         "south": -29,
         "west": -56,
@@ -824,7 +824,7 @@
       "path": "geojson_tiles/tile_lat_m29_lon_m57.geojson",
       "lat": -29,
       "lon": -57,
-      "count": 597,
+      "count": 600,
       "bounds": {
         "south": -29,
         "west": -57,
@@ -836,7 +836,7 @@
       "path": "geojson_tiles/tile_lat_m29_lon_m58.geojson",
       "lat": -29,
       "lon": -58,
-      "count": 2567,
+      "count": 2569,
       "bounds": {
         "south": -29,
         "west": -58,
@@ -848,7 +848,7 @@
       "path": "geojson_tiles/tile_lat_m29_lon_m59.geojson",
       "lat": -29,
       "lon": -59,
-      "count": 608,
+      "count": 610,
       "bounds": {
         "south": -29,
         "west": -59,
@@ -860,7 +860,7 @@
       "path": "geojson_tiles/tile_lat_m29_lon_m60.geojson",
       "lat": -29,
       "lon": -60,
-      "count": 2773,
+      "count": 2779,
       "bounds": {
         "south": -29,
         "west": -60,
@@ -872,7 +872,7 @@
       "path": "geojson_tiles/tile_lat_m29_lon_m61.geojson",
       "lat": -29,
       "lon": -61,
-      "count": 230,
+      "count": 231,
       "bounds": {
         "south": -29,
         "west": -61,
@@ -884,7 +884,7 @@
       "path": "geojson_tiles/tile_lat_m29_lon_m62.geojson",
       "lat": -29,
       "lon": -62,
-      "count": 157,
+      "count": 166,
       "bounds": {
         "south": -29,
         "west": -62,
@@ -932,7 +932,7 @@
       "path": "geojson_tiles/tile_lat_m29_lon_m66.geojson",
       "lat": -29,
       "lon": -66,
-      "count": 2601,
+      "count": 2633,
       "bounds": {
         "south": -29,
         "west": -66,
@@ -944,7 +944,7 @@
       "path": "geojson_tiles/tile_lat_m29_lon_m67.geojson",
       "lat": -29,
       "lon": -67,
-      "count": 565,
+      "count": 573,
       "bounds": {
         "south": -29,
         "west": -67,
@@ -956,7 +956,7 @@
       "path": "geojson_tiles/tile_lat_m29_lon_m68.geojson",
       "lat": -29,
       "lon": -68,
-      "count": 403,
+      "count": 407,
       "bounds": {
         "south": -29,
         "west": -68,
@@ -992,7 +992,7 @@
       "path": "geojson_tiles/tile_lat_m30_lon_m57.geojson",
       "lat": -30,
       "lon": -57,
-      "count": 533,
+      "count": 534,
       "bounds": {
         "south": -30,
         "west": -57,
@@ -1004,7 +1004,7 @@
       "path": "geojson_tiles/tile_lat_m30_lon_m58.geojson",
       "lat": -30,
       "lon": -58,
-      "count": 110,
+      "count": 111,
       "bounds": {
         "south": -30,
         "west": -58,
@@ -1016,7 +1016,7 @@
       "path": "geojson_tiles/tile_lat_m30_lon_m59.geojson",
       "lat": -30,
       "lon": -59,
-      "count": 177,
+      "count": 178,
       "bounds": {
         "south": -30,
         "west": -59,
@@ -1028,7 +1028,7 @@
       "path": "geojson_tiles/tile_lat_m30_lon_m60.geojson",
       "lat": -30,
       "lon": -60,
-      "count": 1056,
+      "count": 1058,
       "bounds": {
         "south": -30,
         "west": -60,
@@ -1040,7 +1040,7 @@
       "path": "geojson_tiles/tile_lat_m30_lon_m61.geojson",
       "lat": -30,
       "lon": -61,
-      "count": 835,
+      "count": 836,
       "bounds": {
         "south": -30,
         "west": -61,
@@ -1052,7 +1052,7 @@
       "path": "geojson_tiles/tile_lat_m30_lon_m62.geojson",
       "lat": -30,
       "lon": -62,
-      "count": 630,
+      "count": 640,
       "bounds": {
         "south": -30,
         "west": -62,
@@ -1076,7 +1076,7 @@
       "path": "geojson_tiles/tile_lat_m30_lon_m64.geojson",
       "lat": -30,
       "lon": -64,
-      "count": 178,
+      "count": 181,
       "bounds": {
         "south": -30,
         "west": -64,
@@ -1112,7 +1112,7 @@
       "path": "geojson_tiles/tile_lat_m30_lon_m67.geojson",
       "lat": -30,
       "lon": -67,
-      "count": 633,
+      "count": 644,
       "bounds": {
         "south": -30,
         "west": -67,
@@ -1124,7 +1124,7 @@
       "path": "geojson_tiles/tile_lat_m30_lon_m68.geojson",
       "lat": -30,
       "lon": -68,
-      "count": 801,
+      "count": 816,
       "bounds": {
         "south": -30,
         "west": -68,
@@ -1136,7 +1136,7 @@
       "path": "geojson_tiles/tile_lat_m30_lon_m69.geojson",
       "lat": -30,
       "lon": -69,
-      "count": 119,
+      "count": 121,
       "bounds": {
         "south": -30,
         "west": -69,
@@ -1148,7 +1148,7 @@
       "path": "geojson_tiles/tile_lat_m30_lon_m70.geojson",
       "lat": -30,
       "lon": -70,
-      "count": 24,
+      "count": 26,
       "bounds": {
         "south": -30,
         "west": -70,
@@ -1160,7 +1160,7 @@
       "path": "geojson_tiles/tile_lat_m31_lon_m58.geojson",
       "lat": -31,
       "lon": -58,
-      "count": 645,
+      "count": 646,
       "bounds": {
         "south": -31,
         "west": -58,
@@ -1172,7 +1172,7 @@
       "path": "geojson_tiles/tile_lat_m31_lon_m59.geojson",
       "lat": -31,
       "lon": -59,
-      "count": 604,
+      "count": 606,
       "bounds": {
         "south": -31,
         "west": -59,
@@ -1184,7 +1184,7 @@
       "path": "geojson_tiles/tile_lat_m31_lon_m60.geojson",
       "lat": -31,
       "lon": -60,
-      "count": 570,
+      "count": 571,
       "bounds": {
         "south": -31,
         "west": -60,
@@ -1196,7 +1196,7 @@
       "path": "geojson_tiles/tile_lat_m31_lon_m61.geojson",
       "lat": -31,
       "lon": -61,
-      "count": 1030,
+      "count": 1033,
       "bounds": {
         "south": -31,
         "west": -61,
@@ -1208,7 +1208,7 @@
       "path": "geojson_tiles/tile_lat_m31_lon_m62.geojson",
       "lat": -31,
       "lon": -62,
-      "count": 616,
+      "count": 624,
       "bounds": {
         "south": -31,
         "west": -62,
@@ -1220,7 +1220,7 @@
       "path": "geojson_tiles/tile_lat_m31_lon_m63.geojson",
       "lat": -31,
       "lon": -63,
-      "count": 762,
+      "count": 764,
       "bounds": {
         "south": -31,
         "west": -63,
@@ -1232,7 +1232,7 @@
       "path": "geojson_tiles/tile_lat_m31_lon_m64.geojson",
       "lat": -31,
       "lon": -64,
-      "count": 432,
+      "count": 439,
       "bounds": {
         "south": -31,
         "west": -64,
@@ -1244,7 +1244,7 @@
       "path": "geojson_tiles/tile_lat_m31_lon_m65.geojson",
       "lat": -31,
       "lon": -65,
-      "count": 3010,
+      "count": 3075,
       "bounds": {
         "south": -31,
         "west": -65,
@@ -1256,7 +1256,7 @@
       "path": "geojson_tiles/tile_lat_m31_lon_m66.geojson",
       "lat": -31,
       "lon": -66,
-      "count": 123,
+      "count": 126,
       "bounds": {
         "south": -31,
         "west": -66,
@@ -1268,7 +1268,7 @@
       "path": "geojson_tiles/tile_lat_m31_lon_m67.geojson",
       "lat": -31,
       "lon": -67,
-      "count": 951,
+      "count": 1067,
       "bounds": {
         "south": -31,
         "west": -67,
@@ -1280,7 +1280,7 @@
       "path": "geojson_tiles/tile_lat_m31_lon_m68.geojson",
       "lat": -31,
       "lon": -68,
-      "count": 400,
+      "count": 405,
       "bounds": {
         "south": -31,
         "west": -68,
@@ -1292,7 +1292,7 @@
       "path": "geojson_tiles/tile_lat_m31_lon_m69.geojson",
       "lat": -31,
       "lon": -69,
-      "count": 165,
+      "count": 167,
       "bounds": {
         "south": -31,
         "west": -69,
@@ -1316,7 +1316,7 @@
       "path": "geojson_tiles/tile_lat_m32_lon_m58.geojson",
       "lat": -32,
       "lon": -58,
-      "count": 394,
+      "count": 395,
       "bounds": {
         "south": -32,
         "west": -58,
@@ -1328,7 +1328,7 @@
       "path": "geojson_tiles/tile_lat_m32_lon_m59.geojson",
       "lat": -32,
       "lon": -59,
-      "count": 2800,
+      "count": 2831,
       "bounds": {
         "south": -32,
         "west": -59,
@@ -1340,7 +1340,7 @@
       "path": "geojson_tiles/tile_lat_m32_lon_m60.geojson",
       "lat": -32,
       "lon": -60,
-      "count": 574,
+      "count": 575,
       "bounds": {
         "south": -32,
         "west": -60,
@@ -1352,7 +1352,7 @@
       "path": "geojson_tiles/tile_lat_m32_lon_m61.geojson",
       "lat": -32,
       "lon": -61,
-      "count": 15223,
+      "count": 15259,
       "bounds": {
         "south": -32,
         "west": -61,
@@ -1364,7 +1364,7 @@
       "path": "geojson_tiles/tile_lat_m32_lon_m62.geojson",
       "lat": -32,
       "lon": -62,
-      "count": 2088,
+      "count": 2097,
       "bounds": {
         "south": -32,
         "west": -62,
@@ -1376,7 +1376,7 @@
       "path": "geojson_tiles/tile_lat_m32_lon_m63.geojson",
       "lat": -32,
       "lon": -63,
-      "count": 195,
+      "count": 197,
       "bounds": {
         "south": -32,
         "west": -63,
@@ -1388,7 +1388,7 @@
       "path": "geojson_tiles/tile_lat_m32_lon_m64.geojson",
       "lat": -32,
       "lon": -64,
-      "count": 500,
+      "count": 502,
       "bounds": {
         "south": -32,
         "west": -64,
@@ -1400,7 +1400,7 @@
       "path": "geojson_tiles/tile_lat_m32_lon_m65.geojson",
       "lat": -32,
       "lon": -65,
-      "count": 14603,
+      "count": 15045,
       "bounds": {
         "south": -32,
         "west": -65,
@@ -1412,7 +1412,7 @@
       "path": "geojson_tiles/tile_lat_m32_lon_m66.geojson",
       "lat": -32,
       "lon": -66,
-      "count": 1612,
+      "count": 1689,
       "bounds": {
         "south": -32,
         "west": -66,
@@ -1424,7 +1424,7 @@
       "path": "geojson_tiles/tile_lat_m32_lon_m67.geojson",
       "lat": -32,
       "lon": -67,
-      "count": 30,
+      "count": 33,
       "bounds": {
         "south": -32,
         "west": -67,
@@ -1448,7 +1448,7 @@
       "path": "geojson_tiles/tile_lat_m32_lon_m69.geojson",
       "lat": -32,
       "lon": -69,
-      "count": 688,
+      "count": 693,
       "bounds": {
         "south": -32,
         "west": -69,
@@ -1460,7 +1460,7 @@
       "path": "geojson_tiles/tile_lat_m32_lon_m70.geojson",
       "lat": -32,
       "lon": -70,
-      "count": 370,
+      "count": 372,
       "bounds": {
         "south": -32,
         "west": -70,
@@ -1484,7 +1484,7 @@
       "path": "geojson_tiles/tile_lat_m33_lon_m59.geojson",
       "lat": -33,
       "lon": -59,
-      "count": 1705,
+      "count": 1738,
       "bounds": {
         "south": -33,
         "west": -59,
@@ -1496,7 +1496,7 @@
       "path": "geojson_tiles/tile_lat_m33_lon_m60.geojson",
       "lat": -33,
       "lon": -60,
-      "count": 294,
+      "count": 296,
       "bounds": {
         "south": -33,
         "west": -60,
@@ -1508,7 +1508,7 @@
       "path": "geojson_tiles/tile_lat_m33_lon_m61.geojson",
       "lat": -33,
       "lon": -61,
-      "count": 6286,
+      "count": 6319,
       "bounds": {
         "south": -33,
         "west": -61,
@@ -1520,7 +1520,7 @@
       "path": "geojson_tiles/tile_lat_m33_lon_m62.geojson",
       "lat": -33,
       "lon": -62,
-      "count": 456,
+      "count": 459,
       "bounds": {
         "south": -33,
         "west": -62,
@@ -1532,7 +1532,7 @@
       "path": "geojson_tiles/tile_lat_m33_lon_m63.geojson",
       "lat": -33,
       "lon": -63,
-      "count": 453,
+      "count": 457,
       "bounds": {
         "south": -33,
         "west": -63,
@@ -1544,7 +1544,7 @@
       "path": "geojson_tiles/tile_lat_m33_lon_m64.geojson",
       "lat": -33,
       "lon": -64,
-      "count": 467,
+      "count": 468,
       "bounds": {
         "south": -33,
         "west": -64,
@@ -1556,7 +1556,7 @@
       "path": "geojson_tiles/tile_lat_m33_lon_m65.geojson",
       "lat": -33,
       "lon": -65,
-      "count": 3511,
+      "count": 3585,
       "bounds": {
         "south": -33,
         "west": -65,
@@ -1568,7 +1568,7 @@
       "path": "geojson_tiles/tile_lat_m33_lon_m66.geojson",
       "lat": -33,
       "lon": -66,
-      "count": 1204,
+      "count": 1221,
       "bounds": {
         "south": -33,
         "west": -66,
@@ -1580,7 +1580,7 @@
       "path": "geojson_tiles/tile_lat_m33_lon_m67.geojson",
       "lat": -33,
       "lon": -67,
-      "count": 644,
+      "count": 649,
       "bounds": {
         "south": -33,
         "west": -67,
@@ -1592,7 +1592,7 @@
       "path": "geojson_tiles/tile_lat_m33_lon_m68.geojson",
       "lat": -33,
       "lon": -68,
-      "count": 373,
+      "count": 377,
       "bounds": {
         "south": -33,
         "west": -68,
@@ -1604,7 +1604,7 @@
       "path": "geojson_tiles/tile_lat_m33_lon_m69.geojson",
       "lat": -33,
       "lon": -69,
-      "count": 3438,
+      "count": 3478,
       "bounds": {
         "south": -33,
         "west": -69,
@@ -1616,7 +1616,7 @@
       "path": "geojson_tiles/tile_lat_m33_lon_m70.geojson",
       "lat": -33,
       "lon": -70,
-      "count": 1756,
+      "count": 1773,
       "bounds": {
         "south": -33,
         "west": -70,
@@ -1640,7 +1640,7 @@
       "path": "geojson_tiles/tile_lat_m34_lon_m59.geojson",
       "lat": -34,
       "lon": -59,
-      "count": 2544,
+      "count": 2557,
       "bounds": {
         "south": -34,
         "west": -59,
@@ -1652,7 +1652,7 @@
       "path": "geojson_tiles/tile_lat_m34_lon_m60.geojson",
       "lat": -34,
       "lon": -60,
-      "count": 1593,
+      "count": 1613,
       "bounds": {
         "south": -34,
         "west": -60,
@@ -1664,7 +1664,7 @@
       "path": "geojson_tiles/tile_lat_m34_lon_m61.geojson",
       "lat": -34,
       "lon": -61,
-      "count": 3011,
+      "count": 3021,
       "bounds": {
         "south": -34,
         "west": -61,
@@ -1688,7 +1688,7 @@
       "path": "geojson_tiles/tile_lat_m34_lon_m63.geojson",
       "lat": -34,
       "lon": -63,
-      "count": 318,
+      "count": 319,
       "bounds": {
         "south": -34,
         "west": -63,
@@ -1712,7 +1712,7 @@
       "path": "geojson_tiles/tile_lat_m34_lon_m65.geojson",
       "lat": -34,
       "lon": -65,
-      "count": 231,
+      "count": 233,
       "bounds": {
         "south": -34,
         "west": -65,
@@ -1724,7 +1724,7 @@
       "path": "geojson_tiles/tile_lat_m34_lon_m66.geojson",
       "lat": -34,
       "lon": -66,
-      "count": 306,
+      "count": 307,
       "bounds": {
         "south": -34,
         "west": -66,
@@ -1736,7 +1736,7 @@
       "path": "geojson_tiles/tile_lat_m34_lon_m67.geojson",
       "lat": -34,
       "lon": -67,
-      "count": 596,
+      "count": 599,
       "bounds": {
         "south": -34,
         "west": -67,
@@ -1748,7 +1748,7 @@
       "path": "geojson_tiles/tile_lat_m34_lon_m68.geojson",
       "lat": -34,
       "lon": -68,
-      "count": 180,
+      "count": 181,
       "bounds": {
         "south": -34,
         "west": -68,
@@ -1760,7 +1760,7 @@
       "path": "geojson_tiles/tile_lat_m34_lon_m69.geojson",
       "lat": -34,
       "lon": -69,
-      "count": 2635,
+      "count": 2646,
       "bounds": {
         "south": -34,
         "west": -69,
@@ -1772,7 +1772,7 @@
       "path": "geojson_tiles/tile_lat_m34_lon_m70.geojson",
       "lat": -34,
       "lon": -70,
-      "count": 3083,
+      "count": 3145,
       "bounds": {
         "south": -34,
         "west": -70,
@@ -1796,7 +1796,7 @@
       "path": "geojson_tiles/tile_lat_m35_lon_m58.geojson",
       "lat": -35,
       "lon": -58,
-      "count": 4129,
+      "count": 4157,
       "bounds": {
         "south": -35,
         "west": -58,
@@ -1808,7 +1808,7 @@
       "path": "geojson_tiles/tile_lat_m35_lon_m59.geojson",
       "lat": -35,
       "lon": -59,
-      "count": 44637,
+      "count": 44963,
       "bounds": {
         "south": -35,
         "west": -59,
@@ -1820,7 +1820,7 @@
       "path": "geojson_tiles/tile_lat_m35_lon_m60.geojson",
       "lat": -35,
       "lon": -60,
-      "count": 1302,
+      "count": 1321,
       "bounds": {
         "south": -35,
         "west": -60,
@@ -1832,7 +1832,7 @@
       "path": "geojson_tiles/tile_lat_m35_lon_m61.geojson",
       "lat": -35,
       "lon": -61,
-      "count": 313,
+      "count": 314,
       "bounds": {
         "south": -35,
         "west": -61,
@@ -1880,7 +1880,7 @@
       "path": "geojson_tiles/tile_lat_m35_lon_m65.geojson",
       "lat": -35,
       "lon": -65,
-      "count": 39,
+      "count": 42,
       "bounds": {
         "south": -35,
         "west": -65,
@@ -1892,7 +1892,7 @@
       "path": "geojson_tiles/tile_lat_m35_lon_m66.geojson",
       "lat": -35,
       "lon": -66,
-      "count": 25,
+      "count": 26,
       "bounds": {
         "south": -35,
         "west": -66,
@@ -1916,7 +1916,7 @@
       "path": "geojson_tiles/tile_lat_m35_lon_m68.geojson",
       "lat": -35,
       "lon": -68,
-      "count": 287,
+      "count": 288,
       "bounds": {
         "south": -35,
         "west": -68,
@@ -1928,7 +1928,7 @@
       "path": "geojson_tiles/tile_lat_m35_lon_m69.geojson",
       "lat": -35,
       "lon": -69,
-      "count": 500,
+      "count": 508,
       "bounds": {
         "south": -35,
         "west": -69,
@@ -1940,7 +1940,7 @@
       "path": "geojson_tiles/tile_lat_m35_lon_m70.geojson",
       "lat": -35,
       "lon": -70,
-      "count": 165,
+      "count": 170,
       "bounds": {
         "south": -35,
         "west": -70,
@@ -1964,7 +1964,7 @@
       "path": "geojson_tiles/tile_lat_m36_lon_m58.geojson",
       "lat": -36,
       "lon": -58,
-      "count": 2437,
+      "count": 2450,
       "bounds": {
         "south": -36,
         "west": -58,
@@ -1976,7 +1976,7 @@
       "path": "geojson_tiles/tile_lat_m36_lon_m59.geojson",
       "lat": -36,
       "lon": -59,
-      "count": 1443,
+      "count": 1461,
       "bounds": {
         "south": -36,
         "west": -59,
@@ -1988,7 +1988,7 @@
       "path": "geojson_tiles/tile_lat_m36_lon_m60.geojson",
       "lat": -36,
       "lon": -60,
-      "count": 702,
+      "count": 704,
       "bounds": {
         "south": -36,
         "west": -60,
@@ -2036,7 +2036,7 @@
       "path": "geojson_tiles/tile_lat_m36_lon_m64.geojson",
       "lat": -36,
       "lon": -64,
-      "count": 4423,
+      "count": 4438,
       "bounds": {
         "south": -36,
         "west": -64,
@@ -2048,7 +2048,7 @@
       "path": "geojson_tiles/tile_lat_m36_lon_m65.geojson",
       "lat": -36,
       "lon": -65,
-      "count": 257,
+      "count": 260,
       "bounds": {
         "south": -36,
         "west": -65,
@@ -2108,7 +2108,7 @@
       "path": "geojson_tiles/tile_lat_m36_lon_m70.geojson",
       "lat": -36,
       "lon": -70,
-      "count": 338,
+      "count": 341,
       "bounds": {
         "south": -36,
         "west": -70,
@@ -2120,7 +2120,7 @@
       "path": "geojson_tiles/tile_lat_m36_lon_m71.geojson",
       "lat": -36,
       "lon": -71,
-      "count": 401,
+      "count": 403,
       "bounds": {
         "south": -36,
         "west": -71,
@@ -2144,7 +2144,7 @@
       "path": "geojson_tiles/tile_lat_m37_lon_m58.geojson",
       "lat": -37,
       "lon": -58,
-      "count": 393,
+      "count": 394,
       "bounds": {
         "south": -37,
         "west": -58,
@@ -2180,7 +2180,7 @@
       "path": "geojson_tiles/tile_lat_m37_lon_m61.geojson",
       "lat": -37,
       "lon": -61,
-      "count": 171,
+      "count": 172,
       "bounds": {
         "south": -37,
         "west": -61,
@@ -2192,7 +2192,7 @@
       "path": "geojson_tiles/tile_lat_m37_lon_m62.geojson",
       "lat": -37,
       "lon": -62,
-      "count": 93,
+      "count": 94,
       "bounds": {
         "south": -37,
         "west": -62,
@@ -2204,7 +2204,7 @@
       "path": "geojson_tiles/tile_lat_m37_lon_m63.geojson",
       "lat": -37,
       "lon": -63,
-      "count": 146,
+      "count": 149,
       "bounds": {
         "south": -37,
         "west": -63,
@@ -2228,7 +2228,7 @@
       "path": "geojson_tiles/tile_lat_m37_lon_m65.geojson",
       "lat": -37,
       "lon": -65,
-      "count": 1057,
+      "count": 1063,
       "bounds": {
         "south": -37,
         "west": -65,
@@ -2276,7 +2276,7 @@
       "path": "geojson_tiles/tile_lat_m37_lon_m69.geojson",
       "lat": -37,
       "lon": -69,
-      "count": 45,
+      "count": 46,
       "bounds": {
         "south": -37,
         "west": -69,
@@ -2288,7 +2288,7 @@
       "path": "geojson_tiles/tile_lat_m37_lon_m70.geojson",
       "lat": -37,
       "lon": -70,
-      "count": 162,
+      "count": 163,
       "bounds": {
         "south": -37,
         "west": -70,
@@ -2312,7 +2312,7 @@
       "path": "geojson_tiles/tile_lat_m37_lon_m72.geojson",
       "lat": -37,
       "lon": -72,
-      "count": 139,
+      "count": 140,
       "bounds": {
         "south": -37,
         "west": -72,
@@ -2324,7 +2324,7 @@
       "path": "geojson_tiles/tile_lat_m38_lon_m57.geojson",
       "lat": -38,
       "lon": -57,
-      "count": 241,
+      "count": 242,
       "bounds": {
         "south": -38,
         "west": -57,
@@ -2336,7 +2336,7 @@
       "path": "geojson_tiles/tile_lat_m38_lon_m58.geojson",
       "lat": -38,
       "lon": -58,
-      "count": 1190,
+      "count": 1200,
       "bounds": {
         "south": -38,
         "west": -58,
@@ -2348,7 +2348,7 @@
       "path": "geojson_tiles/tile_lat_m38_lon_m59.geojson",
       "lat": -38,
       "lon": -59,
-      "count": 201,
+      "count": 205,
       "bounds": {
         "south": -38,
         "west": -59,
@@ -2360,7 +2360,7 @@
       "path": "geojson_tiles/tile_lat_m38_lon_m60.geojson",
       "lat": -38,
       "lon": -60,
-      "count": 675,
+      "count": 697,
       "bounds": {
         "south": -38,
         "west": -60,
@@ -2384,7 +2384,7 @@
       "path": "geojson_tiles/tile_lat_m38_lon_m62.geojson",
       "lat": -38,
       "lon": -62,
-      "count": 246,
+      "count": 247,
       "bounds": {
         "south": -38,
         "west": -62,
@@ -2396,7 +2396,7 @@
       "path": "geojson_tiles/tile_lat_m38_lon_m63.geojson",
       "lat": -38,
       "lon": -63,
-      "count": 566,
+      "count": 583,
       "bounds": {
         "south": -38,
         "west": -63,
@@ -2408,7 +2408,7 @@
       "path": "geojson_tiles/tile_lat_m38_lon_m64.geojson",
       "lat": -38,
       "lon": -64,
-      "count": 352,
+      "count": 356,
       "bounds": {
         "south": -38,
         "west": -64,
@@ -2420,7 +2420,7 @@
       "path": "geojson_tiles/tile_lat_m38_lon_m65.geojson",
       "lat": -38,
       "lon": -65,
-      "count": 2082,
+      "count": 2089,
       "bounds": {
         "south": -38,
         "west": -65,
@@ -2432,7 +2432,7 @@
       "path": "geojson_tiles/tile_lat_m38_lon_m66.geojson",
       "lat": -38,
       "lon": -66,
-      "count": 418,
+      "count": 426,
       "bounds": {
         "south": -38,
         "west": -66,
@@ -2444,7 +2444,7 @@
       "path": "geojson_tiles/tile_lat_m38_lon_m67.geojson",
       "lat": -38,
       "lon": -67,
-      "count": 94,
+      "count": 95,
       "bounds": {
         "south": -38,
         "west": -67,
@@ -2456,7 +2456,7 @@
       "path": "geojson_tiles/tile_lat_m38_lon_m68.geojson",
       "lat": -38,
       "lon": -68,
-      "count": 1112,
+      "count": 1121,
       "bounds": {
         "south": -38,
         "west": -68,
@@ -2468,7 +2468,7 @@
       "path": "geojson_tiles/tile_lat_m38_lon_m69.geojson",
       "lat": -38,
       "lon": -69,
-      "count": 81,
+      "count": 82,
       "bounds": {
         "south": -38,
         "west": -69,
@@ -2480,7 +2480,7 @@
       "path": "geojson_tiles/tile_lat_m38_lon_m70.geojson",
       "lat": -38,
       "lon": -70,
-      "count": 282,
+      "count": 285,
       "bounds": {
         "south": -38,
         "west": -70,
@@ -2492,7 +2492,7 @@
       "path": "geojson_tiles/tile_lat_m38_lon_m71.geojson",
       "lat": -38,
       "lon": -71,
-      "count": 249,
+      "count": 250,
       "bounds": {
         "south": -38,
         "west": -71,
@@ -2504,7 +2504,7 @@
       "path": "geojson_tiles/tile_lat_m38_lon_m72.geojson",
       "lat": -38,
       "lon": -72,
-      "count": 380,
+      "count": 382,
       "bounds": {
         "south": -38,
         "west": -72,
@@ -2516,7 +2516,7 @@
       "path": "geojson_tiles/tile_lat_m39_lon_m58.geojson",
       "lat": -39,
       "lon": -58,
-      "count": 484,
+      "count": 488,
       "bounds": {
         "south": -39,
         "west": -58,
@@ -2528,7 +2528,7 @@
       "path": "geojson_tiles/tile_lat_m39_lon_m59.geojson",
       "lat": -39,
       "lon": -59,
-      "count": 253,
+      "count": 254,
       "bounds": {
         "south": -39,
         "west": -59,
@@ -2552,7 +2552,7 @@
       "path": "geojson_tiles/tile_lat_m39_lon_m61.geojson",
       "lat": -39,
       "lon": -61,
-      "count": 164,
+      "count": 165,
       "bounds": {
         "south": -39,
         "west": -61,
@@ -2564,7 +2564,7 @@
       "path": "geojson_tiles/tile_lat_m39_lon_m62.geojson",
       "lat": -39,
       "lon": -62,
-      "count": 1639,
+      "count": 1650,
       "bounds": {
         "south": -39,
         "west": -62,
@@ -2576,7 +2576,7 @@
       "path": "geojson_tiles/tile_lat_m39_lon_m63.geojson",
       "lat": -39,
       "lon": -63,
-      "count": 2565,
+      "count": 2614,
       "bounds": {
         "south": -39,
         "west": -63,
@@ -2588,7 +2588,7 @@
       "path": "geojson_tiles/tile_lat_m39_lon_m64.geojson",
       "lat": -39,
       "lon": -64,
-      "count": 93,
+      "count": 98,
       "bounds": {
         "south": -39,
         "west": -64,
@@ -2600,7 +2600,7 @@
       "path": "geojson_tiles/tile_lat_m39_lon_m65.geojson",
       "lat": -39,
       "lon": -65,
-      "count": 230,
+      "count": 236,
       "bounds": {
         "south": -39,
         "west": -65,
@@ -2612,7 +2612,7 @@
       "path": "geojson_tiles/tile_lat_m39_lon_m66.geojson",
       "lat": -39,
       "lon": -66,
-      "count": 1059,
+      "count": 1074,
       "bounds": {
         "south": -39,
         "west": -66,
@@ -2648,7 +2648,7 @@
       "path": "geojson_tiles/tile_lat_m39_lon_m69.geojson",
       "lat": -39,
       "lon": -69,
-      "count": 601,
+      "count": 616,
       "bounds": {
         "south": -39,
         "west": -69,
@@ -2684,7 +2684,7 @@
       "path": "geojson_tiles/tile_lat_m39_lon_m72.geojson",
       "lat": -39,
       "lon": -72,
-      "count": 528,
+      "count": 534,
       "bounds": {
         "south": -39,
         "west": -72,
@@ -2744,7 +2744,7 @@
       "path": "geojson_tiles/tile_lat_m40_lon_m66.geojson",
       "lat": -40,
       "lon": -66,
-      "count": 141,
+      "count": 142,
       "bounds": {
         "south": -40,
         "west": -66,
@@ -2768,7 +2768,7 @@
       "path": "geojson_tiles/tile_lat_m40_lon_m68.geojson",
       "lat": -40,
       "lon": -68,
-      "count": 298,
+      "count": 304,
       "bounds": {
         "south": -40,
         "west": -68,
@@ -2780,7 +2780,7 @@
       "path": "geojson_tiles/tile_lat_m40_lon_m69.geojson",
       "lat": -40,
       "lon": -69,
-      "count": 68,
+      "count": 71,
       "bounds": {
         "south": -40,
         "west": -69,
@@ -2792,7 +2792,7 @@
       "path": "geojson_tiles/tile_lat_m40_lon_m70.geojson",
       "lat": -40,
       "lon": -70,
-      "count": 21,
+      "count": 22,
       "bounds": {
         "south": -40,
         "west": -70,
@@ -2804,7 +2804,7 @@
       "path": "geojson_tiles/tile_lat_m40_lon_m71.geojson",
       "lat": -40,
       "lon": -71,
-      "count": 330,
+      "count": 334,
       "bounds": {
         "south": -40,
         "west": -71,
@@ -2816,7 +2816,7 @@
       "path": "geojson_tiles/tile_lat_m40_lon_m72.geojson",
       "lat": -40,
       "lon": -72,
-      "count": 1236,
+      "count": 1240,
       "bounds": {
         "south": -40,
         "west": -72,
@@ -2852,7 +2852,7 @@
       "path": "geojson_tiles/tile_lat_m41_lon_m65.geojson",
       "lat": -41,
       "lon": -65,
-      "count": 259,
+      "count": 260,
       "bounds": {
         "south": -41,
         "west": -65,
@@ -2864,7 +2864,7 @@
       "path": "geojson_tiles/tile_lat_m41_lon_m66.geojson",
       "lat": -41,
       "lon": -66,
-      "count": 365,
+      "count": 369,
       "bounds": {
         "south": -41,
         "west": -66,
@@ -2924,7 +2924,7 @@
       "path": "geojson_tiles/tile_lat_m41_lon_m71.geojson",
       "lat": -41,
       "lon": -71,
-      "count": 161,
+      "count": 166,
       "bounds": {
         "south": -41,
         "west": -71,
@@ -2936,7 +2936,7 @@
       "path": "geojson_tiles/tile_lat_m41_lon_m72.geojson",
       "lat": -41,
       "lon": -72,
-      "count": 3412,
+      "count": 3449,
       "bounds": {
         "south": -41,
         "west": -72,
@@ -2984,7 +2984,7 @@
       "path": "geojson_tiles/tile_lat_m42_lon_m66.geojson",
       "lat": -42,
       "lon": -66,
-      "count": 283,
+      "count": 285,
       "bounds": {
         "south": -42,
         "west": -66,
@@ -3056,7 +3056,7 @@
       "path": "geojson_tiles/tile_lat_m42_lon_m72.geojson",
       "lat": -42,
       "lon": -72,
-      "count": 7874,
+      "count": 7957,
       "bounds": {
         "south": -42,
         "west": -72,
@@ -3080,7 +3080,7 @@
       "path": "geojson_tiles/tile_lat_m43_lon_m65.geojson",
       "lat": -43,
       "lon": -65,
-      "count": 412,
+      "count": 413,
       "bounds": {
         "south": -43,
         "west": -65,
@@ -3152,7 +3152,7 @@
       "path": "geojson_tiles/tile_lat_m43_lon_m71.geojson",
       "lat": -43,
       "lon": -71,
-      "count": 62,
+      "count": 63,
       "bounds": {
         "south": -43,
         "west": -71,
@@ -3164,7 +3164,7 @@
       "path": "geojson_tiles/tile_lat_m43_lon_m72.geojson",
       "lat": -43,
       "lon": -72,
-      "count": 1432,
+      "count": 1433,
       "bounds": {
         "south": -43,
         "west": -72,
@@ -3188,7 +3188,7 @@
       "path": "geojson_tiles/tile_lat_m44_lon_m66.geojson",
       "lat": -44,
       "lon": -66,
-      "count": 172,
+      "count": 175,
       "bounds": {
         "south": -44,
         "west": -66,
@@ -3236,7 +3236,7 @@
       "path": "geojson_tiles/tile_lat_m44_lon_m70.geojson",
       "lat": -44,
       "lon": -70,
-      "count": 50,
+      "count": 52,
       "bounds": {
         "south": -44,
         "west": -70,
@@ -3248,7 +3248,7 @@
       "path": "geojson_tiles/tile_lat_m44_lon_m71.geojson",
       "lat": -44,
       "lon": -71,
-      "count": 61,
+      "count": 60,
       "bounds": {
         "south": -44,
         "west": -71,
@@ -3380,7 +3380,7 @@
       "path": "geojson_tiles/tile_lat_m46_lon_m68.geojson",
       "lat": -46,
       "lon": -68,
-      "count": 53,
+      "count": 54,
       "bounds": {
         "south": -46,
         "west": -68,
@@ -3524,7 +3524,7 @@
       "path": "geojson_tiles/tile_lat_m48_lon_m68.geojson",
       "lat": -48,
       "lon": -68,
-      "count": 11,
+      "count": 13,
       "bounds": {
         "south": -48,
         "west": -68,
@@ -3536,7 +3536,7 @@
       "path": "geojson_tiles/tile_lat_m48_lon_m69.geojson",
       "lat": -48,
       "lon": -69,
-      "count": 8,
+      "count": 9,
       "bounds": {
         "south": -48,
         "west": -69,
@@ -3560,7 +3560,7 @@
       "path": "geojson_tiles/tile_lat_m48_lon_m72.geojson",
       "lat": -48,
       "lon": -72,
-      "count": 236,
+      "count": 237,
       "bounds": {
         "south": -48,
         "west": -72,
@@ -3572,7 +3572,7 @@
       "path": "geojson_tiles/tile_lat_m48_lon_m73.geojson",
       "lat": -48,
       "lon": -73,
-      "count": 178,
+      "count": 189,
       "bounds": {
         "south": -48,
         "west": -73,
@@ -3632,7 +3632,7 @@
       "path": "geojson_tiles/tile_lat_m49_lon_m71.geojson",
       "lat": -49,
       "lon": -71,
-      "count": 47,
+      "count": 48,
       "bounds": {
         "south": -49,
         "west": -71,
@@ -3644,7 +3644,7 @@
       "path": "geojson_tiles/tile_lat_m49_lon_m72.geojson",
       "lat": -49,
       "lon": -72,
-      "count": 208,
+      "count": 211,
       "bounds": {
         "south": -49,
         "west": -72,
@@ -3728,7 +3728,7 @@
       "path": "geojson_tiles/tile_lat_m50_lon_m73.geojson",
       "lat": -50,
       "lon": -73,
-      "count": 2767,
+      "count": 2793,
       "bounds": {
         "south": -50,
         "west": -73,
@@ -3752,7 +3752,7 @@
       "path": "geojson_tiles/tile_lat_m51_lon_m69.geojson",
       "lat": -51,
       "lon": -69,
-      "count": 73,
+      "count": 75,
       "bounds": {
         "south": -51,
         "west": -69,
@@ -3800,7 +3800,7 @@
       "path": "geojson_tiles/tile_lat_m51_lon_m73.geojson",
       "lat": -51,
       "lon": -73,
-      "count": 1005,
+      "count": 1013,
       "bounds": {
         "south": -51,
         "west": -73,
@@ -3812,7 +3812,7 @@
       "path": "geojson_tiles/tile_lat_m51_lon_m74.geojson",
       "lat": -51,
       "lon": -74,
-      "count": 1050,
+      "count": 1056,
       "bounds": {
         "south": -51,
         "west": -74,
@@ -3872,7 +3872,7 @@
       "path": "geojson_tiles/tile_lat_m52_lon_m73.geojson",
       "lat": -52,
       "lon": -73,
-      "count": 62,
+      "count": 63,
       "bounds": {
         "south": -52,
         "west": -73,
@@ -3884,7 +3884,7 @@
       "path": "geojson_tiles/tile_lat_m53_lon_m69.geojson",
       "lat": -53,
       "lon": -69,
-      "count": 52,
+      "count": 53,
       "bounds": {
         "south": -53,
         "west": -69,
@@ -3908,7 +3908,7 @@
       "path": "geojson_tiles/tile_lat_m54_lon_m68.geojson",
       "lat": -54,
       "lon": -68,
-      "count": 303,
+      "count": 306,
       "bounds": {
         "south": -54,
         "west": -68,
@@ -3980,7 +3980,7 @@
       "path": "geojson_tiles/tile_lat_m55_lon_m68.geojson",
       "lat": -55,
       "lon": -68,
-      "count": 988,
+      "count": 990,
       "bounds": {
         "south": -55,
         "west": -68,
@@ -3992,7 +3992,7 @@
       "path": "geojson_tiles/tile_lat_m55_lon_m69.geojson",
       "lat": -55,
       "lon": -69,
-      "count": 8563,
+      "count": 8595,
       "bounds": {
         "south": -55,
         "west": -69,
