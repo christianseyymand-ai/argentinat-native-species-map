@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-07T23:54:59Z",
+  "updated_at_utc": "2026-12-15T07:21:08Z",
   "place_id": "7190",
   "place_name": "Argentina",
   "scope": "Native/endemic Plantae taxa observed in Argentina on iNaturalist / ArgentiNat",
@@ -7,7 +7,7 @@
   "quality_grade": "research",
   "species_available_from_api": 1950,
   "species_written": 1950,
-  "observations_written": 261944,
+  "observations_written": 263391,
   "taxa_processed_this_run": 1950,
   "taxa_with_observations": 1950,
   "taxa_remaining_without_observations": 0,
